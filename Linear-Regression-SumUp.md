@@ -15,6 +15,6 @@ When we see a curve line, we could either fitting using Linear Regression(use lo
 In lasso we penalize the absolute value of the coefficients and in ridge we penalize the square of the coefficients. This process is called regularization.
 
 Below is an image to help better understand the R2:
-![R square](https://en.wikipedia.org/wiki/Coefficient_of_determination#/media/File:Coefficient_of_Determination.svg)
+![R2](https://upload.wikimedia.org/wikipedia/commons/8/86/Coefficient_of_Determination.svg)
 
 The better the linear regression (on the right) fits the data in comparison to the simple average (on the left graph), the closer the value of R^{2} is to 1. The areas of the blue squares represent the squared residuals with respect to the linear regression. The areas of the red squares represent the squared residuals with respect to the average value.
